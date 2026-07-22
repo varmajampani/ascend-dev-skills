@@ -81,20 +81,24 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "SkillForge — Practice, assess, level up" },
+      { title: "SkillForge — Sharpen your engineering edge" },
       {
         name: "description",
         content:
-          "SkillForge is a technical prep platform: log your skills, take dynamic mock tests, track analytics, and see jobs matched to your profile.",
+          "Log your skills, take adaptive mock assessments, follow guided learning paths, and discover jobs matched to your exact profile matrix.",
       },
-      { property: "og:title", content: "SkillForge — Practice, assess, level up" },
+      { property: "og:title", content: "SkillForge — Sharpen your engineering edge" },
       {
         property: "og:description",
         content:
-          "Track your technical skills, take adaptive mock assessments, and discover jobs matched to your profile.",
+          "Log your skills, take adaptive mock assessments, follow guided learning paths, and discover jobs matched to your exact profile matrix.",
       },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
+      { name: "twitter:title", content: "SkillForge — Sharpen your engineering edge" },
+      { name: "twitter:description", content: "Log your skills, take adaptive mock assessments, follow guided learning paths, and discover jobs matched to your exact profile matrix." },
+      { property: "og:image", content: "https://storage.googleapis.com/gpt-engineer-file-uploads/attachments/og-images/843de1b4-8499-4f06-aa4f-dff13a09c750" },
+      { name: "twitter:image", content: "https://storage.googleapis.com/gpt-engineer-file-uploads/attachments/og-images/843de1b4-8499-4f06-aa4f-dff13a09c750" },
     ],
     links: [
       { rel: "stylesheet", href: appCss },

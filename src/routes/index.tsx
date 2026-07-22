@@ -26,7 +26,7 @@ export const Route = createFileRoute("/")({
       {
         property: "og:description",
         content:
-          "The technical prep platform for developers: skill matrix, mock tests, analytics, and matched job listings.",
+          "Log your skills, take adaptive mock assessments, follow guided learning paths, and discover jobs matched to your exact profile matrix.",
       },
     ],
   }),
