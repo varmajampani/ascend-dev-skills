@@ -78,7 +78,7 @@ function Learn() {
               <Typography variant="h6" gutterBottom>
                 Currently learning
               </Typography>
-              <Stack direction="row" spacing={1} flexWrap="wrap" useFlexGap>
+              <Stack direction="row" spacing={1} useFlexGap sx={{flexWrap: "wrap"}}>
                 {learning.map((s) => (
                   <Chip key={s.id} label={s.skill_name} color="secondary" />
                 ))}
@@ -100,9 +100,9 @@ function Learn() {
                 <Paper sx={{ p: 3 }} elevation={0} variant="outlined">
                   <Stack
                     direction="row"
-                    justifyContent="space-between"
-                    alignItems="center"
-                    sx={{ mb: 1.5 }}
+                   
+                   
+                    sx={{ mb: 1.5, justifyContent: "space-between", alignItems: "center"}}
                   >
                     <Typography variant="h6">{s}</Typography>
                     <Button

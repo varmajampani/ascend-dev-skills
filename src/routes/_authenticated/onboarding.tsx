@@ -109,11 +109,11 @@ function Onboarding() {
                 <Box key={skill}>
                   <Stack
                     direction="row"
-                    alignItems="center"
-                    justifyContent="space-between"
-                    sx={{ mb: 1 }}
+                   
+                   
+                    sx={{ mb: 1, justifyContent: "space-between", alignItems: "center"}}
                   >
-                    <Typography fontWeight={600}>{skill}</Typography>
+                    <Typography sx={{fontWeight: 600}}>{skill}</Typography>
                     <TextField
                       size="small"
                       type="number"
@@ -121,7 +121,7 @@ function Onboarding() {
                       onChange={(e) =>
                         setYears(skill, Math.max(0, Number(e.target.value)))
                       }
-                      inputProps={{ min: 0, max: 40, step: 0.5 }}
+                      slotProps={{ htmlInput: { min: 0, max: 40, step: 0.5 } }}
                       sx={{ width: 100 }}
                     />
                   </Stack>
@@ -145,7 +145,7 @@ function Onboarding() {
         )}
 
         {err && <Alert severity="error" sx={{ mb: 2 }}>{err}</Alert>}
-        <Stack direction="row" spacing={2} justifyContent="flex-end">
+        <Stack direction="row" spacing={2} sx={{justifyContent: "flex-end"}}>
           <Button onClick={() => navigate({ to: "/dashboard" })}>Skip for now</Button>
           <Button variant="contained" onClick={save} disabled={saving}>
             {saving ? "Saving…" : "Save & continue"}

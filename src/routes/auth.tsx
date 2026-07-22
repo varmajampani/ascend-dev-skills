@@ -105,7 +105,7 @@ function AuthPage() {
     >
       <Container maxWidth="sm">
         <Paper sx={{ p: 4 }} elevation={0} variant="outlined">
-          <Stack direction="row" spacing={1.5} alignItems="center" sx={{ mb: 3 }}>
+          <Stack direction="row" spacing={1.5} sx={{ mb: 3, alignItems: "center"}}>
             <Box
               sx={{
                 width: 36,
@@ -120,7 +120,7 @@ function AuthPage() {
             >
               <BoltIcon />
             </Box>
-            <Typography variant="h5" fontWeight={800}>
+            <Typography variant="h5" sx={{fontWeight: 800}}>
               SkillForge
             </Typography>
           </Stack>
@@ -161,7 +161,7 @@ function AuthPage() {
                 required
                 value={password}
                 onChange={(e) => setPassword(e.target.value)}
-                inputProps={{ minLength: 6 }}
+                slotProps={{ htmlInput: { minLength: 6 } }}
                 fullWidth
               />
               {err && <Alert severity="info">{err}</Alert>}

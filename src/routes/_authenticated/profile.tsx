@@ -78,7 +78,7 @@ function Profile() {
         <Typography variant="h6" gutterBottom>
           Add a skill
         </Typography>
-        <Grid container spacing={2} alignItems="center">
+        <Grid container spacing={2} sx={{alignItems: "center"}}>
           <Grid size={{ xs: 12, md: 5 }}>
             <FormControl fullWidth size="small">
               <InputLabel id="add-s">Skill</InputLabel>
@@ -107,7 +107,7 @@ function Profile() {
               label="Years"
               value={addYears}
               onChange={(e) => setAddYears(Math.max(0, Number(e.target.value)))}
-              inputProps={{ min: 0, max: 40, step: 0.5 }}
+              slotProps={{ htmlInput: { min: 0, max: 40, step: 0.5 } }}
             />
           </Grid>
           <Grid size={{ xs: 6, md: 2 }}>
@@ -167,8 +167,8 @@ function Profile() {
                 borderRadius: 2,
               }}
             >
-              <Stack direction="row" spacing={1} alignItems="center">
-                <Typography fontWeight={600}>{s.skill_name}</Typography>
+              <Stack direction="row" spacing={1} sx={{alignItems: "center"}}>
+                <Typography sx={{fontWeight: 600}}>{s.skill_name}</Typography>
                 <Chip
                   size="small"
                   label={s.status}
@@ -185,7 +185,7 @@ function Profile() {
                     years_experience: Math.max(0, Number(e.target.value)),
                   })
                 }
-                inputProps={{ min: 0, max: 40, step: 0.5 }}
+                slotProps={{ htmlInput: { min: 0, max: 40, step: 0.5 } }}
               />
               <FormControl size="small">
                 <InputLabel>Status</InputLabel>

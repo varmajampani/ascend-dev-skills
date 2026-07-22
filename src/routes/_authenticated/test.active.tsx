@@ -198,7 +198,7 @@ function ActiveTest() {
     return (
       <AppShell>
         <Paper sx={{ p: 4, maxWidth: 640 }} elevation={0} variant="outlined">
-          <Stack spacing={2} alignItems="flex-start">
+          <Stack spacing={2} sx={{alignItems: "flex-start"}}>
             <CheckCircleIcon
               sx={{ fontSize: 56, color: passed ? "success.main" : "warning.main" }}
             />
@@ -229,9 +229,9 @@ function ActiveTest() {
     <AppShell>
       <Stack
         direction="row"
-        justifyContent="space-between"
-        alignItems="center"
-        sx={{ mb: 2 }}
+       
+       
+        sx={{ mb: 2, justifyContent: "space-between", alignItems: "center"}}
       >
         <Typography variant="h5">
           {skill} · {difficulty}
@@ -247,7 +247,7 @@ function ActiveTest() {
       />
       <Paper sx={{ p: 4, maxWidth: 800 }} elevation={0} variant="outlined">
         <QuestionView q={q} value={current} onChange={setAnswer} />
-        <Stack direction="row" justifyContent="flex-end" sx={{ mt: 4 }}>
+        <Stack direction="row" sx={{ mt: 4, justifyContent: "flex-end"}}>
           {idx < questions.length - 1 ? (
             <Button
               variant="contained"
