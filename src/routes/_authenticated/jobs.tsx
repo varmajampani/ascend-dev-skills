@@ -34,9 +34,9 @@ function JobCard({
     <Paper sx={{ p: 3, height: "100%" }} elevation={0} variant="outlined">
       <Stack
         direction="row"
-        justifyContent="space-between"
-        alignItems="flex-start"
-        sx={{ mb: 1 }}
+       
+       
+        sx={{ mb: 1, justifyContent: "space-between", alignItems: "flex-start"}}
       >
         <Box>
           <Typography variant="h6">{job.title}</Typography>
@@ -46,17 +46,17 @@ function JobCard({
         </Box>
         <Chip label={job.platform} size="small" />
       </Stack>
-      <Stack direction="row" spacing={0.5} flexWrap="wrap" useFlexGap sx={{ my: 1.5 }}>
+      <Stack direction="row" spacing={0.5} useFlexGap sx={{ my: 1.5, flexWrap: "wrap"}}>
         {job.requiredSkills.map((s) => (
           <Chip key={s} label={s} size="small" variant="outlined" />
         ))}
       </Stack>
       <Box sx={{ mb: 2 }}>
-        <Stack direction="row" justifyContent="space-between" sx={{ mb: 0.5 }}>
+        <Stack direction="row" sx={{ mb: 0.5, justifyContent: "space-between"}}>
           <Typography variant="caption" color="text.secondary">
             Match score
           </Typography>
-          <Typography variant="caption" fontWeight={700}>
+          <Typography variant="caption" sx={{fontWeight: 700}}>
             {score}%
           </Typography>
         </Stack>

@@ -58,7 +58,7 @@ export function AppShell({ children }: { children: ReactNode }) {
         <Avatar sx={{ bgcolor: "primary.main", width: 32, height: 32 }}>
           <BoltIcon fontSize="small" />
         </Avatar>
-        <Typography variant="h6" fontWeight={800}>
+        <Typography variant="h6" sx={{fontWeight: 800}}>
           SkillForge
         </Typography>
       </Toolbar>
@@ -126,7 +126,7 @@ export function AppShell({ children }: { children: ReactNode }) {
           >
             <MenuIcon />
           </IconButton>
-          <Typography variant="h6" fontWeight={700} sx={{ flex: 1 }}>
+          <Typography variant="h6" sx={{ flex: 1, fontWeight: 700}}>
             {NAV.find((n) => pathname.startsWith(n.to))?.label ?? "SkillForge"}
           </Typography>
         </Toolbar>

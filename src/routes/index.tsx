@@ -75,11 +75,11 @@ function Landing() {
       <Container maxWidth="lg" sx={{ py: { xs: 6, md: 12 } }}>
         <Stack
           direction="row"
-          alignItems="center"
-          justifyContent="space-between"
-          sx={{ mb: 8 }}
+         
+         
+          sx={{ mb: 8, justifyContent: "space-between", alignItems: "center"}}
         >
-          <Stack direction="row" alignItems="center" spacing={1.5}>
+          <Stack direction="row" spacing={1.5} sx={{alignItems: "center"}}>
             <Box
               sx={{
                 width: 36,
@@ -94,7 +94,7 @@ function Landing() {
             >
               <BoltIcon />
             </Box>
-            <Typography variant="h5" fontWeight={800}>
+            <Typography variant="h5" sx={{fontWeight: 800}}>
               SkillForge
             </Typography>
           </Stack>
@@ -103,7 +103,7 @@ function Landing() {
           </Button>
         </Stack>
 
-        <Grid container spacing={6} alignItems="center">
+        <Grid container spacing={6} sx={{alignItems: "center"}}>
           <Grid size={{ xs: 12, md: 7 }}>
             <Typography variant="h2" sx={{ fontSize: { xs: 40, md: 56 }, mb: 3 }}>
               Log your skills. Prove them. Get matched.
@@ -146,7 +146,7 @@ function Landing() {
               <Typography variant="overline" color="text.secondary">
                 Your snapshot
               </Typography>
-              <Typography variant="h4" fontWeight={800} sx={{ mb: 2 }}>
+              <Typography variant="h4" sx={{ mb: 2, fontWeight: 800}}>
                 4 skills · 12 tests · 87% avg
               </Typography>
               <Stack spacing={1.5}>

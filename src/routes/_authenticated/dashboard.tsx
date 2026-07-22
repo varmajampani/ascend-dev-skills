@@ -42,12 +42,12 @@ function StatCard({
 }) {
   return (
     <Paper sx={{ p: 3, height: "100%" }} elevation={0} variant="outlined">
-      <Stack direction="row" justifyContent="space-between" alignItems="flex-start">
+      <Stack direction="row" sx={{justifyContent: "space-between", alignItems: "flex-start"}}>
         <Box>
           <Typography variant="overline" color="text.secondary">
             {label}
           </Typography>
-          <Typography variant="h4" fontWeight={800}>
+          <Typography variant="h4" sx={{fontWeight: 800}}>
             {value}
           </Typography>
           {hint && (
@@ -173,10 +173,10 @@ function Dashboard() {
                 <Box key={row.skill}>
                   <Stack
                     direction="row"
-                    justifyContent="space-between"
-                    sx={{ mb: 0.5 }}
+                   
+                    sx={{ mb: 0.5, justifyContent: "space-between"}}
                   >
-                    <Typography variant="body2" fontWeight={600}>
+                    <Typography variant="body2" sx={{fontWeight: 600}}>
                       {row.skill}
                     </Typography>
                     <Typography variant="caption" color="text.secondary">
