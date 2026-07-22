@@ -14,7 +14,96 @@ export type Database = {
   }
   public: {
     Tables: {
-      [_ in never]: never
+      job_view_logs: {
+        Row: {
+          application_link: string | null
+          company: string
+          id: string
+          job_title: string
+          platform: string
+          user_id: string
+          viewed_at: string
+        }
+        Insert: {
+          application_link?: string | null
+          company: string
+          id?: string
+          job_title: string
+          platform: string
+          user_id: string
+          viewed_at?: string
+        }
+        Update: {
+          application_link?: string | null
+          company?: string
+          id?: string
+          job_title?: string
+          platform?: string
+          user_id?: string
+          viewed_at?: string
+        }
+        Relationships: []
+      }
+      test_results: {
+        Row: {
+          correct_answers: number
+          created_at: string
+          difficulty: Database["public"]["Enums"]["difficulty_level"]
+          id: string
+          score_percentage: number
+          skill_name: string
+          total_questions: number
+          user_id: string
+        }
+        Insert: {
+          correct_answers: number
+          created_at?: string
+          difficulty?: Database["public"]["Enums"]["difficulty_level"]
+          id?: string
+          score_percentage: number
+          skill_name: string
+          total_questions: number
+          user_id: string
+        }
+        Update: {
+          correct_answers?: number
+          created_at?: string
+          difficulty?: Database["public"]["Enums"]["difficulty_level"]
+          id?: string
+          score_percentage?: number
+          skill_name?: string
+          total_questions?: number
+          user_id?: string
+        }
+        Relationships: []
+      }
+      user_skills: {
+        Row: {
+          created_at: string
+          id: string
+          skill_name: string
+          status: Database["public"]["Enums"]["skill_status"]
+          user_id: string
+          years_experience: number
+        }
+        Insert: {
+          created_at?: string
+          id?: string
+          skill_name: string
+          status?: Database["public"]["Enums"]["skill_status"]
+          user_id: string
+          years_experience?: number
+        }
+        Update: {
+          created_at?: string
+          id?: string
+          skill_name?: string
+          status?: Database["public"]["Enums"]["skill_status"]
+          user_id?: string
+          years_experience?: number
+        }
+        Relationships: []
+      }
     }
     Views: {
       [_ in never]: never
@@ -23,7 +112,8 @@ export type Database = {
       [_ in never]: never
     }
     Enums: {
-      [_ in never]: never
+      difficulty_level: "BASIC" | "INTERMEDIATE" | "ADVANCED"
+      skill_status: "PREFERRED" | "LEARNING"
     }
     CompositeTypes: {
       [_ in never]: never
@@ -150,6 +240,9 @@ export type CompositeTypes<
 
 export const Constants = {
   public: {
-    Enums: {},
+    Enums: {
+      difficulty_level: ["BASIC", "INTERMEDIATE", "ADVANCED"],
+      skill_status: ["PREFERRED", "LEARNING"],
+    },
   },
 } as const
