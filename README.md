@@ -1,29 +1,47 @@
-# Welcome to your Lovable project
+# Ascend Dev Skills
 
-This project was built with [Lovable](https://lovable.dev).
+A modern web application designed to help developers track, practice, and elevate their engineering skills through structured learning paths and hands-on challenges.
 
-## Build with Lovable
+## Features
 
-Open your project in the [Lovable editor](https://lovable.dev) and keep building.
+- **Structured Skill Tracks:** Organize and follow clear development roadmaps across frontend, backend, and full-stack technologies.
+- **Interactive Practice:** Reinforce core programming concepts and practical coding workflows.
+- **Responsive UI:** Built with a clean, fast, and accessible interface tailored for focused learning.
 
-- **Ship faster**: describe what you want to build and Lovable handles the code.
-- **Stay in sync**: connect the project to GitHub and every change made in Lovable is committed straight to your repository.
-- **Full ownership**: this code is yours. Push to your repository and your changes sync back into Lovable, ready for your next prompt.
+## Tech Stack
 
-## Development
+- **Framework:** [TanStack Start](https://tanstack.com/start)
+- **Language:** [TypeScript](https://www.typescriptlang.org/)
+- **UI Library:** [React](https://react.dev/)
+- **Styling:** [Tailwind CSS](https://tailwindcss.com/)
 
-Prefer working locally? You need Node.js and npm — [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating).
+## Getting Started
+
+### Prerequisites
+
+Ensure you have **Node.js** and **npm** installed locally (recommended via [nvm](https://github.com/nvm-sh/nvm)).
+
+### Local Development
+
+1. **Clone the repository:**
 
 ```sh
-git clone <this-repository-url>
-cd <repository-name>
-npm i
+git clone [https://github.com/varmajampani/ascend-dev-skills.git](https://github.com/varmajampani/ascend-dev-skills.git)
+cd ascend-dev-skills
+```
+
+2. **Install dependencies:**
+
+```sh
+npm install
+```
+
+3. **Start the development server:**
+
+```sh
 npm run dev
 ```
 
-## Built with
+## License
 
-- TanStack Start
-- TypeScript
-- React
-- Tailwind CSS
+This project is open source and available under the [MIT License](LICENSE).
